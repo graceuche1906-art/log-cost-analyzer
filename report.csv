@@ -1,0 +1,9 @@
+report_type,service,ERROR,WARNING,team,total_cost,total_budget,over_budget
+log,auth,1,2,,,,
+log,db,2,3,,,,
+log,payments,1,1,,,,
+log,web,2,5,,,,
+billing,,,,analytics,665.10,1000.00,No
+billing,,,,data,1700.80,1500.00,Yes
+billing,,,,payments,1961.05,1950.00,Yes
+billing,,,,platform,1646.15,2050.00,No

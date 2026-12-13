@@ -1,0 +1,38 @@
+2026-11-20 09:01:01 ERROR db Connection timed out
+2026-11-20 09:01:30 ERROR web Invalid token
+2026-11-20 09:03:04 INFO payments Request completed
+2026-11-20 09:03:35 INFO web Health check passed
+2026-11-20 09:04:06 WARNING web Slow response
+2026-11-20 09:04:54 WARNING web High memory use
+2026-11-20 09:05:20 ERROR web Query failed
+2026-11-20 09:06:17 INFO web Cache refreshed
+2026-11-20 09:07:48 ERROR payments Connection timed out
+### log rotated ###
+2026-11-20 09:09:22 WARNING payments Disk usage above 75%
+2026-11-20 09:09:54 INFO web Request completed
+2026-11-20 09:11:33 INFO db Cache refreshed
+2026-11-20 09:12:52 WARNING db Disk usage above 75%
+2026-11-20 09:13:50 INFO payments Health check passed
+2026-11-20 09:14:20 WARNING db Disk usage above 75%
+2026-11-20 09:16:13 INFO web Request completed
+2026-11-20 09:17:38 INFO auth Health check passed
+2026-11-20 09:19:57 INFO web Request completed
+2026-11-20 09:21:54 WARNING auth Disk usage above 75%
+2026-11-20 09:23:42 INFO db Session started
+2026-11-20 09:24:10 ERROR auth Upstream unavailable
+2026-11-20 09:25:59 WARNING web Disk usage above 75%
+2026-11-20 09:27:41 WARNING db Disk usage above 75%
+corrupted entry
+2026-11-20 09:29:32 INFO auth Request completed
+2026-11-20 09:31:52 INFO payments Request completed
+2026-11-20 09:33:15 INFO auth Health check passed
+2026-11-20 09:35:09 INFO db Session started
+2026-11-20 09:35:39 INFO db Cache refreshed
+2026-11-20 09:37:52 INFO db Cache refreshed
+2026-11-20 09:39:42 INFO auth Session started
+2026-11-20 09:40:31 INFO payments Health check passed
+2026-11-20 09:41:20 WARNING web High memory use
+2026-11-20 09:43:26 WARNING auth Disk usage above 75%
+2026-11-20 09:43:46 INFO auth Cache refreshed
+2026-11-20 09:44:22 WARNING web High memory use
+2026-11-20 09:46:37 ERROR db Upstream unavailable
